@@ -1,0 +1,9 @@
+[
+  {
+    "repository": "https://github.com/taza-ae/dubai-metro",
+    "revision": "7856d340a9abf5c7b5188ab73618f44fd93349c8",
+    "path": "ridership/ridership_annual.csv",
+    "url": "https://raw.githubusercontent.com/taza-ae/dubai-metro/7856d340a9abf5c7b5188ab73618f44fd93349c8/ridership/ridership_annual.csv",
+    "sha256": "af463d9a4dc81f59b918fcd0eec76f1a9a1e5556c406cb9778c11ce219f2dd1f"
+  }
+]

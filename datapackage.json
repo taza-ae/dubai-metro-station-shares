@@ -1,0 +1,121 @@
+{
+  "name": "dubai-metro-station-shares",
+  "title": "Where Dubai Metro station counts concentrate",
+  "description": "The five busiest stations accounted for 23.06% of Dubai Metro station counts in 2025, close to their combined 23.38% share in 2022.",
+  "version": "1.0.0",
+  "homepage": "https://github.com/taza-ae/dubai-metro-station-shares",
+  "keywords": [
+    "Dubai",
+    "metro",
+    "RTA",
+    "public transport",
+    "stations"
+  ],
+  "contributors": [
+    {
+      "title": "Taza",
+      "path": "https://taza.ae/",
+      "role": "author"
+    }
+  ],
+  "sources": [
+    {
+      "title": "dubai-metro",
+      "path": "https://raw.githubusercontent.com/taza-ae/dubai-metro/7856d340a9abf5c7b5188ab73618f44fd93349c8/ridership/ridership_annual.csv"
+    }
+  ],
+  "resources": [
+    {
+      "name": "dubai-metro-station-shares",
+      "path": "data.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "licenses": [
+        {
+          "title": "Dubai Open Data Licence",
+          "path": "https://data.dubai/"
+        }
+      ],
+      "hash": "sha256:1fb51cb64497be2384567dd24102739be8132239d8e110510ff8764988ed004d",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "station_id",
+            "type": "string",
+            "description": "Persistent station identifier",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Station label",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "rank",
+            "type": "integer",
+            "description": "Descending rank",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "fixed_stations",
+            "type": "integer",
+            "description": "Common panel size",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "station_count",
+            "type": "integer",
+            "description": "Annual station count, including estimates",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "panel_total",
+            "type": "integer",
+            "description": "Sum of annual station counts",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "share_pct",
+            "type": "number",
+            "description": "Share of panel total, %",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "cumulative_pct",
+            "type": "number",
+            "description": "Combined share through this rank, %",
+            "constraints": {
+              "required": true
+            }
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    }
+  ]
+}
