@@ -1,0 +1,90 @@
+[
+  {
+    "name": "monthly",
+    "path": "analysis/monthly.csv",
+    "rows": 1272,
+    "columns": [
+      "station_id",
+      "month",
+      "count",
+      "days_observed"
+    ],
+    "sha256": "908aabcb8e02b26502edebc98c4e509462e1b33275cc8fbf15ada09a06407c6a",
+    "url": "https://raw.githubusercontent.com/taza-ae/dubai-metro-station-shares/main/analysis/monthly.csv"
+  },
+  {
+    "name": "reversals",
+    "path": "analysis/reversals.csv",
+    "rows": 1775,
+    "columns": [
+      "window",
+      "leader_2022",
+      "leader_2025",
+      "margin_2022",
+      "margin_2025"
+    ],
+    "sha256": "d1bfe04283f4d7993e4685c5ca20fe9ee29acd8bffc8bc3247f5fd754773fd68",
+    "url": "https://raw.githubusercontent.com/taza-ae/dubai-metro-station-shares/main/analysis/reversals.csv"
+  },
+  {
+    "name": "stations",
+    "path": "analysis/stations.csv",
+    "rows": 1484,
+    "columns": [
+      "window",
+      "station_id",
+      "name",
+      "count_2022",
+      "count_2025",
+      "growth_pct",
+      "rank_2022",
+      "rank_2025",
+      "share_2022_pct",
+      "share_2025_pct",
+      "change_pp"
+    ],
+    "sha256": "9793d5d1c25363254d291a26006f6a9ff73d6a44138c3af10d88121eefb4a9d6",
+    "url": "https://raw.githubusercontent.com/taza-ae/dubai-metro-station-shares/main/analysis/stations.csv"
+  },
+  {
+    "name": "windows",
+    "path": "analysis/windows.csv",
+    "rows": 28,
+    "columns": [
+      "window",
+      "months",
+      "days_2025",
+      "total_2022",
+      "total_2025",
+      "rising_counts",
+      "gaining_share",
+      "reversals",
+      "involving_expo",
+      "largest_gain",
+      "largest_loss",
+      "top1_2022_pct",
+      "top1_2025_pct",
+      "top1_fixed_2025_pct",
+      "top3_2022_pct",
+      "top3_2025_pct",
+      "top3_fixed_2025_pct",
+      "top5_2022_pct",
+      "top5_2025_pct",
+      "top5_fixed_2025_pct",
+      "top10_2022_pct",
+      "top10_2025_pct",
+      "top10_fixed_2025_pct",
+      "top15_2022_pct",
+      "top15_2025_pct",
+      "top15_fixed_2025_pct",
+      "top20_2022_pct",
+      "top20_2025_pct",
+      "top20_fixed_2025_pct",
+      "top25_2022_pct",
+      "top25_2025_pct",
+      "top25_fixed_2025_pct"
+    ],
+    "sha256": "1b3c98d86e3b73cc618986cd075159affcb4d83ad0ac0efe63ec5b41a02a1e14",
+    "url": "https://raw.githubusercontent.com/taza-ae/dubai-metro-station-shares/main/analysis/windows.csv"
+  }
+]

@@ -1,26 +1,26 @@
 {
   "id": "dubai-metro-station-shares",
-  "title": "Where Dubai Metro station counts concentrate",
-  "edition": "1.0.0",
+  "title": "The Dubai Metro station that changes the ranking",
+  "edition": "1.1.0",
   "coverage": "2022 and 2025",
   "author": "Taza",
   "author_url": "https://taza.ae/",
   "source_url": "https://github.com/taza-ae/dubai-metro-station-shares",
-  "credit": "Taza (https://taza.ae), Where Dubai Metro station counts concentrate, v1.0.0. Source data: Roads and Transport Authority, Dubai · station series.",
+  "credit": "Taza (https://taza.ae), The Dubai Metro station that changes the ranking. Source data: Roads and Transport Authority, Dubai · station series. https://doi.org/10.5281/zenodo.25669074",
   "provider": "Roads and Transport Authority, Dubai · station series",
   "license": "Dubai Open Data Licence",
-  "terms": "https://github.com/taza-ae/dubai-metro-station-shares/blob/v1.0.0/NOTICE.md",
+  "terms": "https://github.com/taza-ae/dubai-metro-station-shares/blob/main/NOTICE.md",
   "summary": "The five busiest stations accounted for 23.06% of Dubai Metro station counts in 2025, close to their combined 23.38% share in 2022.",
   "context": "BurJuman led both years. Union moved from third to second and Business Bay joined the top five in 2025. The first five stations are selected independently each year from the same 53-station panel.",
   "limitations": "The estimated 2025 station sum is 386.4 million versus RTA’s 294.7 million riders. These measures differ. Use the shares only within the station file. They cannot measure distinct riders, crowding or the probability of finding a seat.",
   "method": "Retain the 53 metro stations with twelve usable months in both 2022 and 2025. Exclude tram stops and the incomplete years 2023 and 2024. The 2025 inputs include monthly estimates scaled from observed days. For each year sort annual counts in descending order and divide by that year’s panel sum. Cumulative shares use the unrounded counts. A station ID follows the station through name changes.",
   "summary_ar": "سجّلت أكثر خمس محطات ازدحاماً نحو ٢٣٪ من مجموع العدّ في بيانات المحطات لعام ٢٠٢٥. ويختلف هذا المجموع عن عدد ركاب المترو المعلن.",
   "rows": 106,
-  "csv": "https://raw.githubusercontent.com/taza-ae/dubai-metro-station-shares/v1.0.0/data.csv",
-  "json": "https://raw.githubusercontent.com/taza-ae/dubai-metro-station-shares/v1.0.0/records.json",
-  "schema": "https://raw.githubusercontent.com/taza-ae/dubai-metro-station-shares/v1.0.0/datapackage.json",
-  "chart": "https://raw.githubusercontent.com/taza-ae/dubai-metro-station-shares/v1.0.0/chart.png",
-  "svg": "https://raw.githubusercontent.com/taza-ae/dubai-metro-station-shares/v1.0.0/chart.svg",
+  "csv": "https://raw.githubusercontent.com/taza-ae/dubai-metro-station-shares/main/data.csv",
+  "json": "https://raw.githubusercontent.com/taza-ae/dubai-metro-station-shares/main/records.json",
+  "schema": "https://raw.githubusercontent.com/taza-ae/dubai-metro-station-shares/main/datapackage.json",
+  "chart": "https://raw.githubusercontent.com/taza-ae/dubai-metro-station-shares/main/chart.png",
+  "svg": "https://raw.githubusercontent.com/taza-ae/dubai-metro-station-shares/main/chart.svg",
   "embed": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-metro-station-shares/embed.html",
   "html": "<iframe src=\"https://taza-ae-dubai-data-desk.static.hf.space/dubai-metro-station-shares/embed.html\" title=\"Where Dubai Metro station counts concentrate\" width=\"100%\" height=\"680\" style=\"border:0\" loading=\"lazy\"></iframe>",
   "inputs": [
@@ -31,5 +31,100 @@
       "url": "https://raw.githubusercontent.com/taza-ae/dubai-metro/7856d340a9abf5c7b5188ab73618f44fd93349c8/ridership/ridership_annual.csv",
       "sha256": "af463d9a4dc81f59b918fcd0eec76f1a9a1e5556c406cb9778c11ce219f2dd1f"
     }
-  ]
+  ],
+  "headline": "EXPO 2020 lost the most share across the two full years. It gained the most when the comparison starts in April.",
+  "doi": "https://doi.org/10.5281/zenodo.25669074",
+  "interactive": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-metro-station-shares/explore.html",
+  "notebook": "https://github.com/taza-ae/dubai-metro-station-shares/blob/main/study.ipynb",
+  "supplementary_tables": [
+    {
+      "name": "monthly",
+      "path": "analysis/monthly.csv",
+      "rows": 1272,
+      "columns": [
+        "station_id",
+        "month",
+        "count",
+        "days_observed"
+      ],
+      "sha256": "908aabcb8e02b26502edebc98c4e509462e1b33275cc8fbf15ada09a06407c6a",
+      "url": "https://raw.githubusercontent.com/taza-ae/dubai-metro-station-shares/main/analysis/monthly.csv"
+    },
+    {
+      "name": "reversals",
+      "path": "analysis/reversals.csv",
+      "rows": 1775,
+      "columns": [
+        "window",
+        "leader_2022",
+        "leader_2025",
+        "margin_2022",
+        "margin_2025"
+      ],
+      "sha256": "d1bfe04283f4d7993e4685c5ca20fe9ee29acd8bffc8bc3247f5fd754773fd68",
+      "url": "https://raw.githubusercontent.com/taza-ae/dubai-metro-station-shares/main/analysis/reversals.csv"
+    },
+    {
+      "name": "stations",
+      "path": "analysis/stations.csv",
+      "rows": 1484,
+      "columns": [
+        "window",
+        "station_id",
+        "name",
+        "count_2022",
+        "count_2025",
+        "growth_pct",
+        "rank_2022",
+        "rank_2025",
+        "share_2022_pct",
+        "share_2025_pct",
+        "change_pp"
+      ],
+      "sha256": "9793d5d1c25363254d291a26006f6a9ff73d6a44138c3af10d88121eefb4a9d6",
+      "url": "https://raw.githubusercontent.com/taza-ae/dubai-metro-station-shares/main/analysis/stations.csv"
+    },
+    {
+      "name": "windows",
+      "path": "analysis/windows.csv",
+      "rows": 28,
+      "columns": [
+        "window",
+        "months",
+        "days_2025",
+        "total_2022",
+        "total_2025",
+        "rising_counts",
+        "gaining_share",
+        "reversals",
+        "involving_expo",
+        "largest_gain",
+        "largest_loss",
+        "top1_2022_pct",
+        "top1_2025_pct",
+        "top1_fixed_2025_pct",
+        "top3_2022_pct",
+        "top3_2025_pct",
+        "top3_fixed_2025_pct",
+        "top5_2022_pct",
+        "top5_2025_pct",
+        "top5_fixed_2025_pct",
+        "top10_2022_pct",
+        "top10_2025_pct",
+        "top10_fixed_2025_pct",
+        "top15_2022_pct",
+        "top15_2025_pct",
+        "top15_fixed_2025_pct",
+        "top20_2022_pct",
+        "top20_2025_pct",
+        "top20_fixed_2025_pct",
+        "top25_2022_pct",
+        "top25_2025_pct",
+        "top25_fixed_2025_pct"
+      ],
+      "sha256": "1b3c98d86e3b73cc618986cd075159affcb4d83ad0ac0efe63ec5b41a02a1e14",
+      "url": "https://raw.githubusercontent.com/taza-ae/dubai-metro-station-shares/main/analysis/windows.csv"
+    }
+  ],
+  "huggingface": "https://huggingface.co/datasets/taza-ae/dubai-metro-station-shares"
 }

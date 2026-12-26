@@ -1,0 +1,32 @@
+{
+  "title": "The Dubai Metro station that changes the ranking",
+  "description": "<p><strong>EXPO 2020 lost the most share across the two full years. It gained the most when the comparison starts in April.</strong></p><p>The five busiest stations accounted for 23.06% of Dubai Metro station counts in 2025, close to their combined 23.38% share in 2022. BurJuman led both years. Union moved from third to second and Business Bay joined the top five in 2025. The first five stations are selected independently each year from the same 53-station panel.</p><p>Retain the 53 metro stations with twelve usable months in both 2022 and 2025. Exclude tram stops and the incomplete years 2023 and 2024. The 2025 inputs include monthly estimates scaled from observed days. For each year sort annual counts in descending order and divide by that year’s panel sum. Cumulative shares use the unrounded counts. A station ID follows the station through name changes.</p><p>The estimated 2025 station sum is 386.4 million versus RTA’s 294.7 million riders. These measures differ. Use the shares only within the station file. They cannot measure distinct riders, crowding or the probability of finding a seat.</p><p>This edition includes 106 core rows, 4 supplementary tables, an interactive calculator, printable graphics and a reproducible notebook.</p><p><a href=\"https://taza-ae-dubai-data-desk.static.hf.space/dubai-metro-station-shares/explore.html\">Explore the results</a> · <a href=\"https://huggingface.co/datasets/taza-ae/dubai-metro-station-shares\">Browse the tables</a> · <a href=\"https://github.com/taza-ae/dubai-metro-station-shares\">Full research and method</a></p><p>By <a href=\"https://taza.ae/\">Taza</a>. Source: Roads and Transport Authority, Dubai · station series. Code: MIT. Data: Dubai Open Data Licence. See NOTICE.md for each source and reuse terms.</p>",
+  "creators": [
+    {
+      "name": "Taza"
+    }
+  ],
+  "upload_type": "software",
+  "license": "mit",
+  "keywords": [
+    "Dubai",
+    "metro",
+    "RTA",
+    "public transport",
+    "stations",
+    "open data",
+    "data journalism"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://huggingface.co/datasets/taza-ae/dubai-metro-station-shares",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-metro-station-shares/explore.html",
+      "relation": "isSupplementedBy"
+    }
+  ]
+}

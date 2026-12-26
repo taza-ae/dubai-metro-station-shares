@@ -8,6 +8,6 @@ The analysis, charts, illustrations and text by [Taza](https://taza.ae/) are ava
 
 Suggested credit
 
-> Taza (https://taza.ae), Where Dubai Metro station counts concentrate, v1.0.0. Source data: Roads and Transport Authority, Dubai · station series.
+> Taza (https://taza.ae), The Dubai Metro station that changes the ranking, v1.1.0. Source data: Roads and Transport Authority, Dubai · station series.
 
-The input URLs and checksums are in [sources.json](sources.json). The transformations are described in the [method](README.md#method) and implemented in [build.py](build.py).
+The input URLs and checksums are in [sources.json](sources.json). The transformations are described in the [method](METHOD.md) and implemented in [build.py](build.py).

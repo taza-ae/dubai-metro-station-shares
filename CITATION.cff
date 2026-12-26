@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: "Please cite this release and credit the original data providers listed in NOTICE.md."
 type: software
-title: "Where Dubai Metro station counts concentrate"
-abstract: "The five busiest stations accounted for 23.06% of Dubai Metro station counts in 2025, close to their combined 23.38% share in 2022. The estimated 2025 station sum is 386.4 million versus RTA’s 294.7 million riders. These measures differ. Use the shares only within the station file. They cannot measure distinct riders, crowding or the probability of finding a seat. Reproducible tables and a standalone chart by Taza. The MIT licence covers code. See NOTICE.md for the separate terms for data and artwork."
+title: "The Dubai Metro station that changes the ranking"
+abstract: "EXPO 2020 lost the most share across the two full years. It gained the most when the comparison starts in April. The five busiest stations accounted for 23.06% of Dubai Metro station counts in 2025, close to their combined 23.38% share in 2022. The estimated 2025 station sum is 386.4 million versus RTA’s 294.7 million riders. These measures differ. Use the shares only within the station file. They cannot measure distinct riders, crowding or the probability of finding a seat. Code: MIT. Please see NOTICE.md for the separate terms for artwork and data."
 authors:
   - name: "Taza"
     website: "https://taza.ae/"
-version: "1.0.0"
+version: "1.1.0"
 date-released: "2026-12-27"
 repository-code: "https://github.com/taza-ae/dubai-metro-station-shares"
 url: "https://github.com/taza-ae/dubai-metro-station-shares"
