@@ -1,8 +1,8 @@
-<p align="center"><a href="https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-metro-station-shares&utm_content=cover"><img src="cover.jpg" alt="EXPO 2020 lost the most share across the two full years. It gained the most when the comparison starts in April." width="100%"></a></p>
+<p align="center"><a href="https://taza.ae/research/studies/dubai-metro-station-shares/?utm_source=github&utm_medium=referral&utm_campaign=dubai-metro-station-shares&utm_content=cover"><img src="cover.jpg" alt="EXPO 2020 lost the most share across the two full years. It gained the most when the comparison starts in April." width="100%"></a></p>
 
 # The Dubai Metro station that changes the ranking
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669074.svg)](https://doi.org/10.5281/zenodo.25669074) &nbsp; **2022 and 2025** · [Taza Research](https://taza.ae/open-data/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669074.svg)](https://doi.org/10.5281/zenodo.25669074) &nbsp; **2022 and 2025** · [Read the study on Taza](https://taza.ae/research/studies/dubai-metro-station-shares/) · [Research library](https://taza.ae/research/studies/)
 
 **[Try the interactive comparison](https://taza-ae-dubai-data-desk.static.hf.space/dubai-metro-station-shares/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-metro-station-shares) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
