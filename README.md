@@ -4,7 +4,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669074.svg)](https://doi.org/10.5281/zenodo.25669074) &nbsp; **2022 and 2025** · [Read the study on Taza](https://taza.ae/research/studies/dubai-metro-station-shares/) · [Research library](https://taza.ae/research/studies/)
 
-**[Try the interactive comparison](https://taza-ae-dubai-data-desk.static.hf.space/dubai-metro-station-shares/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-metro-station-shares) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
+**[Try the interactive comparison](https://taza.ae/research/desk/dubai-metro-station-shares/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-metro-station-shares) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
 In March 2022, **EXPO 2020 topped the Dubai Metro station table**. That single month’s count of 2.28 million was bigger than the station’s estimated count for the whole of 2025. Yet compare April with April, May with May and so on through December, and 2025 wins every time.
 
@@ -158,12 +158,13 @@ Taza’s published analysis and artwork use [CC BY 4.0](https://creativecommons.
 
 Suggested source line
 
-> [Taza](https://taza.ae/), [The Dubai Metro station that changes the ranking](https://doi.org/10.5281/zenodo.25669074), 2022 and 2025. Data from Roads and Transport Authority, Dubai · station series.
+> [Taza Research (taza.ae)](https://taza.ae/research/studies/dubai-metro-station-shares/), [The Dubai Metro station that changes the ranking](https://doi.org/10.5281/zenodo.25669074), 2022 and 2025. Data from Roads and Transport Authority, Dubai · station series.
 
 To embed the graphic with a source link, paste this into your page or host [the HTML file](embed.html).
 
 ```html
-<iframe src="https://taza-ae-dubai-data-desk.static.hf.space/dubai-metro-station-shares/embed.html" title="Where Dubai Metro station counts concentrate" width="100%" height="680" style="border:0" loading="lazy"></iframe>
+<iframe src="https://taza.ae/research/desk/dubai-metro-station-shares/embed.html" title="Where Dubai Metro station counts concentrate" width="100%" height="680" style="border:0" loading="lazy" referrerpolicy="no-referrer"></iframe>
+<p>Source · <a href="https://taza.ae/research/studies/dubai-metro-station-shares/">Taza Research (taza.ae)</a> · The Dubai Metro station that changes the ranking<br>Data from Roads and Transport Authority, Dubai · station series.</p>
 ```
 
 ## For data users
@@ -177,7 +178,8 @@ from urllib.request import urlopen
 study = json.load(urlopen("https://raw.githubusercontent.com/taza-ae/dubai-metro-station-shares/main/story.json"))
 rows = json.load(urlopen(study["json"]))
 assert len(rows) == study["rows"]
-print(study["credit"], study["limitations"], rows[0])
+print(study["credit"], "https://taza.ae/research/studies/dubai-metro-station-shares/")
+print(study["limitations"], rows[0])
 ```
 
 ## About Taza
